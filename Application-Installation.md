@@ -27,7 +27,7 @@ docker run -p 5432:5432 --name <your_custom_postgresql_container_name> \
 -v /<your_data_path>/pgdata:/var/lib/postgresql/data \
 -d
 ```
-***CAUTION***: PostgreSQL container's port must be 5432!
+***CAUTION***: PostgreSQL container's port must be 5432!      
 3. Access PostgreSQL's container via bash.
 ```
 docker exec -it <your_custom_postgresql_container_name> /bin/bash
